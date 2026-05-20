@@ -4,26 +4,28 @@ import { motion } from "framer-motion";
 
 const branches = [
   {
-    city: "Chennai",
-    address: "Anna Nagar, Chennai, Tamil Nadu",
-    phone: "+91 98765 43210",
+    city: "Tuticorin",
+    address: "P&T Colony, Tuticorin, Tamil Nadu",
+    phone: "+91 96777 23589",
   },
   {
-    city: "Coimbatore",
-    address: "RS Puram, Coimbatore, Tamil Nadu",
-    phone: "+91 98765 43210",
+    city: "Tirunelveli",
+    address: "KTC Nagar, Tirunelveli, Tamil Nadu",
+    phone: "+91 96777 23589",
   },
   {
     city: "Madurai",
-    address: "KK Nagar, Madurai, Tamil Nadu",
-    phone: "+91 98765 43210",
+    address: "Othakadai, Madurai, Tamil Nadu",
+    phone: "+91 99948 26589",
   },
 ];
 
 export default function Contact() {
   return (
-    <section className="relative bg-zinc-950 py-32 px-6 overflow-hidden">
-
+    <section
+  id="contact"
+  className="relative bg-zinc-950 py-32 px-6 overflow-hidden"
+>
       {/* Background Glow */}
       <div
         className="absolute top-0 right-0 rounded-full bg-orange-500/10 blur-3xl"

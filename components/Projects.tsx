@@ -25,8 +25,10 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section className="bg-black py-32 px-6 relative overflow-hidden">
-
+    <section
+  id="projects"
+  className="bg-black py-32 px-6 relative overflow-hidden"
+>
       {/* Heading */}
       <div className="max-w-7xl mx-auto mb-24">
 

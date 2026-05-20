@@ -10,21 +10,23 @@ const services = [ {
     title: "Construction",
     desc: "Premium residential and commercial construction solutions.",
   },
- 
-  {
-    title: "Revit Architecture",
-    desc: "Advanced architectural visualization and planning systems.",
-  },
   {
     title: "Interior Design",
     desc: "Luxury interior experiences with modern aesthetics.",
   },
+  {
+    title: "Revit Architecture",
+    desc: "Advanced architectural visualization and planning systems.",
+  },
+ 
 ];
 
 export default function Services() {
   return (
-    <section className="min-h-screen bg-black px-6 py-32 relative overflow-hidden">
-
+    <section
+  id="services"
+  className="min-h-screen bg-black px-6 py-32 relative overflow-hidden"
+>
       {/* Section Heading */}
       <div className="max-w-7xl mx-auto mb-24">
 

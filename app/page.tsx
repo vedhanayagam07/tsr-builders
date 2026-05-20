@@ -54,8 +54,10 @@ export default function Home() {
       />
 
       {/* HERO SECTION */}
-      <section className="relative h-screen flex items-center justify-center overflow-hidden">
-
+      <section
+  id="home"
+  className="relative h-screen flex items-center justify-center overflow-hidden"
+>
         {/* Grid Background */}
         <div className="absolute inset-0 opacity-20">
           <div
@@ -107,17 +109,19 @@ export default function Home() {
             Construction • Real Estate • Revit Architecture • Interior Design
           </p>
 
-          <motion.button
-            whileHover={{
-              scale: 1.05,
-            }}
-            whileTap={{
-              scale: 0.95,
-            }}
-            className="mt-10 border border-orange-400 px-8 py-4 rounded-full text-sm md:text-base hover:bg-orange-400 hover:text-black transition-all duration-500"
-          >
-            Explore Projects
-          </motion.button>
+          <a href="#projects">
+            <motion.button
+              whileHover={{
+                scale: 1.05,
+              }}
+              whileTap={{
+                scale: 0.95,
+              }}
+              className="mt-10 border border-orange-400 px-8 py-4 rounded-full text-sm md:text-base hover:bg-orange-400 hover:text-black transition-all duration-500"
+            >
+              Explore Projects
+            </motion.button>
+          </a>
 
         </motion.div>
 
@@ -134,8 +138,10 @@ export default function Home() {
       </section>
 
       {/* ABOUT SECTION */}
-      <section className="min-h-screen bg-zinc-950 flex items-center justify-center px-6 relative">
-
+      <section
+  id="about"
+  className="min-h-screen bg-zinc-950 flex items-center justify-center px-6 relative"
+>
         <motion.div
           initial={{ opacity: 0, y: 100 }}
           whileInView={{ opacity: 1, y: 0 }}
